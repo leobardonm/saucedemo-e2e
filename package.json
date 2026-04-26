@@ -1,0 +1,16 @@
+{
+  "name": "saucedemo-e2e",
+  "version": "1.0.0",
+  "description": "Pruebas E2E SauceDemo con Playwright + QASE",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:qase": "QASE_MODE=testops npx playwright test",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "dotenv": "^17.4.2",
+    "playwright-qase-reporter": "^2.3.0"
+  }
+}
